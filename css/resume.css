@@ -1,0 +1,27 @@
+/* Résumé-specific details layered over the existing Bootstrap theme. */
+.resume { max-width: 1120px; font-size: 1rem; }
+.resume-intro { margin-bottom: 3rem; padding-bottom: 2rem; border-bottom: 1px solid #dee2e6; }
+.resume-summary { font-size: 1.25rem; margin: 0 0 1rem; }
+.resume-contact { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; font-style: normal; font-size: .95rem; overflow-wrap: anywhere; }
+.resume-contact a { text-decoration: underline; text-underline-offset: 3px; }
+.resume section { margin-bottom: 2.5rem; }
+.resume h2 { color: #0085a1; font-size: 1.1rem; text-transform: uppercase; letter-spacing: .08em; border-bottom: 1px solid #dee2e6; padding-bottom: .75rem; margin-bottom: 1.5rem; }
+.resume h3 { font-size: 1.25rem; margin-bottom: .4rem; line-height: 1.4; }
+.resume-entry { margin-bottom: 2rem; }
+.resume .resume-role { margin: 0 0 .25rem; font-weight: 600; }
+.resume .resume-date { margin: 0 0 .75rem; color: #5b636b; font-size: .9rem; }
+.resume ul { padding-left: 1.25rem; margin-top: .75rem; line-height: 1.75; }
+.resume li { margin-bottom: .5rem; }
+.resume-sidebar { background: #f8f9fa; padding-top: 1.5rem; border-radius: 8px; align-self: start; }
+@media print {
+    #mainNav, header.masthead { display: none; }
+    .resume { max-width: none; padding: 0 !important; font-size: 10pt; }
+    .resume-intro::before { content: "Bryce Griffin — Résumé"; display: block; font-size: 22pt; font-weight: bold; margin-bottom: 1rem; }
+    .resume-entry, .resume-sidebar section { break-inside: avoid; }
+}
+
+/* A plain header keeps the focus on the portrait and résumé. */
+header.masthead.resume-header { background-color: #173c49; padding-top: 8rem; padding-bottom: 3rem; }
+header.masthead.resume-header::before { display: none; }
+header.masthead.resume-header .site-heading h1 { font-size: clamp(2.5rem, 6vw, 4rem); }
+.resume-headshot { display: block; width: 180px; height: 180px; margin: 0 auto 1.5rem; object-fit: cover; object-position: center; border-radius: 50%; border: 4px solid #fff; }

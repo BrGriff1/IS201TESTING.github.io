@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Cup Info</title>
+    <link rel="stylesheet" href="css/fromscratch.css">
+</head>
+<body id="top">
+    <!-- DIV 1: navigation -->
+    <div class="navigation">
+        <nav aria-label="Main navigation">
+            <a href="index.html">Résumé</a>
+            <a href="webapp.html">Fun</a>
+            <a href="fromscratch.html" aria-current="page">From Scratch</a>
+        </nav>
+    </div>
+
+    <!-- DIV 2: heading and your image -->
+    <div class="heading">
+        <h1>World Cup Info</h1>
+        <p>Explore past champions, memorable finals, and World Cup data.</p>
+        <img class="world-cup-image" src="assets/img/images.jpg"
+             alt="World cup promotional image">
+        <nav class="section-links" aria-label="World Cup sections">
+            <a href="#winners">Past winners</a>
+            <a href="#highlights">Final highlights</a>
+            <a href="#tableau">Explore the data</a>
+        </nav>
+    </div>
+
+    <!-- DIV 3: all of the main content -->
+    <div class="content">
+        <main>
+            <section id="winners">
+                <h2>Past winners</h2>
+                <p>A few past champions of the men's FIFA World Cup.</p>
+                <!-- Numbered list with a bulleted list inside each entry.
+                     Copy an entire outer <li>...</li> block to add another winner. -->
+                <ol class="winners-list">
+                    <li>
+                        <h3>2022 — Argentina</h3>
+                        <ul>
+                            <li>Runner-up: France</li>
+                            <li>Host country: Qatar</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3>2018 — France</h3>
+                        <ul>
+                            <li>Runner-up: Croatia</li>
+                            <li>Host country: Russia</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3>2014 — Germany</h3>
+                        <ul>
+                            <li>Runner-up: Argentina</li>
+                            <li>Host country: Brazil</li>
+                        </ul>
+                    </li>
+                </ol>
+            </section>
+
+            <section id="highlights">
+                <h2>World Cup final highlights</h2>
+                <iframe class="video-embed"
+                    src="https://www.youtube.com/embed/Mxkg3qLIPC8"
+                    title="World Cup final highlights"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen></iframe>
+            </section>
+
+            <section id="tableau">
+                <h2>Explore World Cup data</h2>
+                <div class="tableauPlaceholder" id="viz1797471211080" style="position: relative">
+                    <noscript>
+                        <a href="#">
+                            <img alt="World Cup Goals by Team" src="https://public.tableau.com/static/images/Wo/WorldCupGoalsbyTeam_17974711332290/WorldCupGoalsbyTeam/1_rss.png" style="border: none" />
+                        </a>
+                    </noscript>
+                    <object class="tableauViz" style="display: none;">
+                        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F" />
+                        <param name="embed_code_version" value="3" />
+                        <param name="site_root" value="" />
+                        <param name="name" value="WorldCupGoalsbyTeam_17974711332290/WorldCupGoalsbyTeam" />
+                        <param name="tabs" value="no" />
+                        <param name="toolbar" value="yes" />
+                        <param name="static_image" value="https://public.tableau.com/static/images/Wo/WorldCupGoalsbyTeam_17974711332290/WorldCupGoalsbyTeam/1.png" />
+                        <param name="animate_transition" value="yes" />
+                        <param name="display_static_image" value="yes" />
+                        <param name="display_spinner" value="yes" />
+                        <param name="display_overlay" value="yes" />
+                        <param name="display_count" value="yes" />
+                        <param name="language" value="en-US" />
+                    </object>
+                </div>
+                <script type="text/javascript">
+                    var divElement = document.getElementById('viz1797471211080');
+                    var vizElement = divElement.getElementsByTagName('object')[0];
+                    vizElement.style.width = '100%';
+                    vizElement.style.height = (divElement.offsetWidth * 0.75) + 'px';
+                    var scriptElement = document.createElement('script');
+                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+                    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+                </script>
+            </section>
+        </main>
+        <footer>
+            <a href="#top">Back to top ↑</a>
+            <a href="webapp.html">Visit the Fun app →</a>
+        </footer>
+    </div>
+</body>
+</html>
